@@ -1,0 +1,108 @@
+/* ===== Tipografia e resets leves ===== */
+:root{
+  --bg-principal:#f2efe6;   /* bege claro da capa SP */
+  --bg-sp:#ffe2bd;          /* SP - próximo ao slide */
+  --tx-sp:#a12600;
+
+  --bg-rj:#cfe2ff;          /* RJ - azul claro */
+  --tx-rj:#263d7a;
+
+  --bg-mg:#f5f0cc;          /* MG - amarelo palha */
+  --tx-mg:#3c5a2b;
+
+  --bg-bloco:#ffffff;
+  --tx-normal:#222;
+  --tx-dim:#555;
+  --borda:#e0e0e0;
+}
+
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{ margin:0; color:var(--tx-normal); background:#fafafa; font-family: 'Saira', system-ui, -apple-system, Arial, sans-serif; line-height:1.6;}
+h1,h2{ line-height:1.25; margin:0 0 .5rem; }
+h3{ margin:1.25rem 0 .5rem; }
+p{ margin:.5rem 0 1rem; }
+a{ color:#1a44c6; }
+
+/* ===== Containers e espaçamentos (Box Model) ===== */
+.container{
+  max-width: 1040px;
+  margin: 0 auto;                 /* margin auto centraliza horizontalmente (aula) */
+  padding: 24px;                  /* padding: margem interna */
+}
+.lead{ color:var(--tx-dim); }
+
+/* ===== Seções da página principal ===== */
+.pg-principal header.container{ background:var(--bg-principal); border:1px solid var(--borda); border-radius:10px; }
+.sec{ padding: 24px 0; }
+.sec .container{ background:var(--bg-bloco); border:1px solid var(--borda); border-radius:12px; }
+.sec-sp{ background: var(--bg-sp); }
+.sec-rj{ background: var(--bg-rj); }
+.sec-mg{ background: var(--bg-mg); }
+.sec-sp h2{ color:var(--tx-sp); }
+.sec-rj h2{ color:var(--tx-rj); font-family:'Dancing Script', cursive; }
+.sec-mg h2{ color:var(--tx-mg); font-family:'Merriweather', serif; }
+.info-list{ padding-left:18px; }
+.map-wrap{ margin:.25rem 0 1rem; }
+.map-wrap iframe{ width:100%; height:320px; border:0; }
+
+/* Tabelas: fundo branco e fonte preta (requisito) */
+.table-wrap{ overflow-x:auto; background:#fff; border:1px solid var(--borda); border-radius:8px; }
+table{ width:100%; border-collapse:collapse; font-size:.95rem; color:#000; background:#fff; }
+thead th{ text-align:left; padding:10px 12px; border-bottom:2px solid #ddd; }
+tbody td{ padding:10px 12px; border-bottom:1px solid #eee; }
+
+/* Link para página do estado */
+.link-estado{ margin-top:12px; }
+
+/* ===== Páginas dos estados ===== */
+.pg-estado header{ padding-top: 16px; }
+.pg-estado .anchors{ margin:.5rem 0 1.25rem 1.25rem; }
+.pg-estado .anchors li{ margin: 4px 0; }
+
+.pg-estado.sp{ background: var(--bg-sp); }
+.pg-estado.rj{ background: var(--bg-rj); }
+.pg-estado.mg{ background: var(--bg-mg); }
+
+/* Títulos por estado (fonte exigida) */
+.pg-estado.sp{ font-family:'Saira', system-ui, Arial, sans-serif; }
+.pg-estado.rj{ font-family:'Dancing Script', cursive; }
+.pg-estado.mg{ font-family:'Merriweather', serif; }
+
+/* Blocos de cidade */
+.city{
+  background:#fff;
+  border:1px solid var(--borda);
+  border-radius:12px;
+  padding:18px;                 /* padding demonstra margem interna */
+  margin: 20px 0;               /* margin externa separando as caixas */
+}
+.city .desc{ color:#4b5563; font-style:italic; }
+.city .pop{ color:#6b7280; margin-top:.25rem; }
+
+/* Galeria de 3 imagens lado a lado responsiva */
+.galeria{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 12px 0;
+}
+.galeria img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+}
+
+/* Navegação de retorno */
+.voltas{ margin:.5rem 0 0; }
+.voltas a{ text-decoration:underline; }
+
+/* Rodapé */
+.footer{ color:#6b7280; font-size:.9rem; }
+@media (max-width: 820px){
+  .galeria{ grid-template-columns:1fr; }
+  .galeria img{ height:200px; }
+}
+        
